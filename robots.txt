@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vcenct.github.io/sitemap.xml
